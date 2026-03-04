@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canais de Apoio - Violência Contra a Mulher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">💜</span>
+                <span class="logo-text">Quebre o Silêncio</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="sobre.html" class="nav-link">Entenda o Problema</a>
+                </li>
+                <li class="nav-item">
+                    <a href="leis.html" class="nav-link">Direitos e Leis</a>
+                </li>
+                <li class="nav-item">
+                    <a href="ajuda.html" class="nav-link nav-link-destaque active">Canais de Apoio</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header page-header-urgente">
+        <div class="page-header-content">
+            <h1 class="page-title">Canais de Apoio</h1>
+            <p class="page-subtitle">
+                Você não está sozinha. Existem pessoas e instituições prontas para ajudar. Não tenha medo de pedir auxílio.
+            </p>
+        </div>
+    </header>
+
+    <!-- Seção: Emergência Imediata -->
+    <section class="content-section section-emergencia">
+        <div class="container">
+            <div class="emergencia-banner">
+                <div class="emergencia-icon">🚨</div>
+                <div class="emergencia-text">
+                    <h2>Em caso de emergência imediata</h2>
+                    <p>Se você está em perigo agora, ligue para a Polícia Militar</p>
+                </div>
+                <a href="tel:190" class="btn-emergencia">
+                    <span class="btn-numero">190</span>
+                    <span class="btn-label">Ligar Agora</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Números de Emergência -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title text-center">Números de Emergência</h2>
+            <p class="section-intro text-center">
+                Guarde esses números. Eles podem salvar vidas.
+            </p>
+
+            <div class="emergency-grid">
+                <!-- Ligue 180 -->
+                <div class="emergency-card emergency-destaque">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">📞</div>
+                        <span class="emergency-card-badge">Principal</span>
+                    </div>
+                    <h3 class="emergency-card-title">Ligue 180</h3>
+                    <p class="emergency-card-desc">Central de Atendimento à Mulher</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas, todos os dias</p>
+                        <p><strong>Atendimento:</strong> Gratuito e sigiloso</p>
+                        <p><strong>Serviços:</strong> Orientações, encaminhamentos, denúncias</p>
+                    </div>
+                    <a href="tel:180" class="btn-emergency-card">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 180
+                    </a>
+                </div>
+
+                <!-- Polícia Militar -->
+                <div class="emergency-card">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">👮</div>
+                    </div>
+                    <h3 class="emergency-card-title">190</h3>
+                    <p class="emergency-card-desc">Polícia Militar</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas</p>
+                        <p><strong>Quando ligar:</strong> Emergências, risco imediato</p>
+                        <p><strong>Atendimento:</strong> Emergencial</p>
+                    </div>
+                    <a href="tel:190" class="btn-emergency-card btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 190
+                    </a>
+                </div>
+
+                <!-- Delegacia da Mulher -->
+                <div class="emergency-card">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">⚖️</div>
+                    </div>
+                    <h3 class="emergency-card-title">197</h3>
+                    <p class="emergency-card-desc">Delegacia da Mulher</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas</p>
+                        <p><strong>Quando ligar:</strong> Denúncias, registrar BO</p>
+                        <p><strong>Atendimento:</strong> Especializado</p>
+                    </div>
+                    <a href="tel:197" class="btn-emergency-card btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 197
+                    </a>
+                </div>
+
+                <!-- SAMU -->
+                <div class="emergency-card">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">🚑</div>
+                    </div>
+                    <h3 class="emergency-card-title">192</h3>
+                    <p class="emergency-card-desc">SAMU</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas</p>
+                        <p><strong>Quando ligar:</strong> Emergências médicas</p>
+                        <p><strong>Atendimento:</strong> Socorro médico</p>
+                    </div>
+                    <a href="tel:192" class="btn-emergency-card btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 192
+                    </a>
+                </div>
+
+                <!-- Disque Denúncia -->
+                <div class="emergency-card">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">📢</div>
+                    </div>
+                    <h3 class="emergency-card-title">181</h3>
+                    <p class="emergency-card-desc">Disque Denúncia</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas</p>
+                        <p><strong>Quando ligar:</strong> Denúncias anônimas</p>
+                        <p><strong>Atendimento:</strong> Sigiloso</p>
+                    </div>
+                    <a href="tel:181" class="btn-emergency-card btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 181
+                    </a>
+                </div>
+
+                <!-- CVV -->
+                <div class="emergency-card">
+                    <div class="emergency-card-header">
+                        <div class="emergency-card-icon">💚</div>
+                    </div>
+                    <h3 class="emergency-card-title">188</h3>
+                    <p class="emergency-card-desc">CVV - Centro de Valorização da Vida</p>
+                    <div class="emergency-card-info">
+                        <p><strong>Funcionamento:</strong> 24 horas</p>
+                        <p><strong>Quando ligar:</strong> Apoio emocional</p>
+                        <p><strong>Atendimento:</strong> Voluntário e sigiloso</p>
+                    </div>
+                    <a href="tel:188" class="btn-emergency-card btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligar 188
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Como Denunciar -->
+    <section class="content-section section-lilas">
+        <div class="container">
+            <h2 class="section-title text-center">Como Denunciar</h2>
+            <div class="denuncia-steps">
+                <div class="denuncia-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Ligue para o 180</h3>
+                        <p>A Central de Atendimento à Mulher oferece orientação gratuita e sigilosa, 24 horas por dia.</p>
+                    </div>
+                </div>
+                <div class="denuncia-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Procure uma Delegacia</h3>
+                        <p>Dirija-se a uma Delegacia da Mulher ou qualquer delegacia para registrar um Boletim de Ocorrência (BO).</p>
+                    </div>
+                </div>
+                <div class="denuncia-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Peça Medidas Protetivas</h3>
+                        <p>O delegado pode solicitar medidas protetivas de urgência para proteger você imediatamente.</p>
+                    </div>
+                </div>
+                <div class="denuncia-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Busque Apoio</h3>
+                        <p>Procure uma Casa da Mulher Brasileira ou centro de referência para apoio psicológico e jurídico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Serviços de Apoio -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title text-center">Serviços de Apoio</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">🏠</div>
+                    <h3>Casa da Mulher Brasileira</h3>
+                    <p>Centros que oferecem atendimento integral: jurídico, psicológico, social e de saúde.</p>
+                    <a href="https://www.gov.br/mdh/pt-br/assuntos/direitos-humanos-e-sociais/casas-da-mulher-brasileira" target="_blank" class="servico-link">Encontre a mais próxima →</a>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">⚖️</div>
+                    <h3>Defensoria Pública</h3>
+                    <p>Atendimento jurídico gratuito para mulheres em situação de violência.</p>
+                    <a href="https://www.defensoria.sp.def.br/" target="_blank" class="servico-link">Acesse aqui →</a>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">💜</div>
+                    <h3>Ministério da Mulher</h3>
+                    <p>Informações sobre políticas públicas e direitos das mulheres.</p>
+                    <a href="https://www.gov.br/mulher/pt-br" target="_blank" class="servico-link">Visite o site →</a>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">📱</div>
+                    <h3>App Mulher Segura</h3>
+                    <p>Aplicativo do governo para denúncias e acesso rápido a serviços de apoio.</p>
+                    <span class="servico-note">Disponível para Android e iOS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Mensagem de Apoio -->
+    <section class="content-section section-roxo">
+        <div class="container">
+            <div class="mensagem-apoio">
+                <div class="mensagem-icon">💜</div>
+                <h2 class="mensagem-title">Você não está sozinha</h2>
+                <div class="mensagem-text">
+                    <p>
+                        Sei que pode parecer difícil, assustador e até impossível, mas existem pessoas dispostas a ajudar. 
+                        Você merece viver sem medo, sem violência, com dignidade.
+                    </p>
+                    <p>
+                        O primeiro passo é o mais difícil, mas também é o mais importante. 
+                        Quebrar o silêncio é um ato de coragem e amor próprio.
+                    </p>
+                    <p class="mensagem-destaque">
+                        <strong>Lembre-se: a violência não é normal. Você tem direito a uma vida segura e feliz.</strong>
+                    </p>
+                </div>
+                <div class="mensagem-contato">
+                    <p>Precisa conversar? Ligue agora:</p>
+                    <a href="tel:180" class="btn-mensagem">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Ligue 180
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">💜 Quebre o Silêncio</span>
+                    <p class="footer-description">
+                        Projeto educacional de conscientização sobre violência contra a mulher.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Entenda o Problema</a></li>
+                        <li><a href="leis.html">Direitos e Leis</a></li>
+                        <li><a href="ajuda.html">Canais de Apoio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-emergency">
+                    <h4>Emergência</h4>
+                    <div class="emergency-numbers">
+                        <div class="emergency-item">
+                            <span class="emergency-label">Ligue 180</span>
+                            <span class="emergency-desc">Central de Atendimento</span>
+                        </div>
+                        <div class="emergency-item">
+                            <span class="emergency-label">190</span>
+                            <span class="emergency-desc">Polícia Militar</span>
+                        </div>
+                        <div class="emergency-item">
+                            <span class="emergency-label">197</span>
+                            <span class="emergency-desc">Delegacia da Mulher</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Quebre o Silêncio - Projeto Educacional</p>
+                <p class="footer-message">💜 Juntas somos mais fortes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

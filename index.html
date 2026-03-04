@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Violência Contra a Mulher - Quebre o Silêncio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">💜</span>
+                <span class="logo-text">Quebre o Silêncio</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="sobre.html" class="nav-link">Entenda o Problema</a>
+                </li>
+                <li class="nav-item">
+                    <a href="leis.html" class="nav-link">Direitos e Leis</a>
+                </li>
+                <li class="nav-item">
+                    <a href="ajuda.html" class="nav-link nav-link-destaque">Canais de Apoio</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">🎗️</span>
+                <span>Campanha de Conscientização</span>
+            </div>
+            <h1 class="hero-title">
+                Onde existe respeito,<br>
+                <span class="highlight">a violência não faz morada.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Quebre o silêncio, mude o destino.
+            </p>
+            <p class="hero-description">
+                Este projeto tem como objetivo informar, conscientizar e empoderar mulheres 
+                sobre seus direitos, ajudando a identificar e combater todas as formas de violência. 
+                Juntas, podemos construir uma sociedade mais justa e segura.
+            </p>
+            <div class="hero-buttons">
+                <a href="sobre.html" class="btn btn-primary">
+                    <span>Conheça o Projeto</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="ajuda.html" class="btn btn-secondary">
+                    <span>Preciso de Ajuda</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Role para baixo</span>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Estatísticas com Gráficos -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title text-center">A realidade da violência no Brasil</h2>
+            <p class="section-intro text-center">Dados oficiais do Anuário Brasileiro de Segurança Pública 2025</p>
+            
+            <div class="charts-container">
+                <!-- Gráfico de Barras Horizontal -->
+                <div class="chart-wrapper">
+                    <h3 class="chart-title">📊 Tipos de Violência Contra a Mulher</h3>
+                    <p class="chart-subtitle">Percentual de mulheres que sofreram cada tipo de violência nos últimos 12 meses</p>
+                    
+                    <div class="bar-chart">
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span class="bar-name">Psicológica</span>
+                                <span class="bar-value">31,4%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="--bar-width: 31.4%; --bar-color: #9333EA;" data-width="31.4"></div>
+                            </div>
+                            <span class="bar-desc">Insultos, humilhações, xingamentos</span>
+                        </div>
+                        
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span class="bar-name">Sexual</span>
+                                <span class="bar-value">21,1%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="--bar-width: 21.1%; --bar-color: #A855F7;" data-width="21.1"></div>
+                            </div>
+                            <span class="bar-desc">Forçada a relações contra a vontade</span>
+                        </div>
+                        
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span class="bar-name">Física</span>
+                                <span class="bar-value">16,9%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="--bar-width: 16.9%; --bar-color: #C084FC;" data-width="16.9"></div>
+                            </div>
+                            <span class="bar-desc">Tapas, empurrões, chutes</span>
+                        </div>
+                        
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span class="bar-name">Moral/Stalking</span>
+                                <span class="bar-value">16,1%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="--bar-width: 16.1%; --bar-color: #D8B4FE;" data-width="16.1"></div>
+                            </div>
+                            <span class="bar-desc">Ameaças, perseguição, difamação</span>
+                        </div>
+                        
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span class="bar-name">Patrimonial</span>
+                                <span class="bar-value">10,3%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="--bar-width: 10.3%; --bar-color: #E9D5FF;" data-width="10.3"></div>
+                            </div>
+                            <span class="bar-desc">Acesso a recursos negado</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gráfico de Rosca (Doughnut) -->
+                <div class="chart-wrapper">
+                    <h3 class="chart-title">🍩 Proporção de Vítimas</h3>
+                    <p class="chart-subtitle">Mulheres que sofreram violência nos últimos 12 meses</p>
+                    
+                    <div class="doughnut-chart-container">
+                        <div class="doughnut-chart">
+                            <svg viewBox="0 0 200 200" class="doughnut-svg">
+                                <!-- Círculo de fundo -->
+                                <circle cx="100" cy="100" r="80" fill="none" stroke="#F3E8FF" stroke-width="30"/>
+                                
+                                <!-- Segmento das vítimas (37,5%) -->
+                                <circle cx="100" cy="100" r="80" fill="none" stroke="url(#gradientDoughnut)" 
+                                        stroke-width="30" 
+                                        stroke-dasharray="188.5 314" 
+                                        stroke-dashoffset="0"
+                                        stroke-linecap="round"
+                                        class="doughnut-segment"
+                                        transform="rotate(-90 100 100)"/>
+                                
+                                <!-- Gradient definition -->
+                                <defs>
+                                    <linearGradient id="gradientDoughnut" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#9333EA"/>
+                                        <stop offset="100%" style="stop-color:#C084FC"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            
+                            <!-- Centro com texto -->
+                            <div class="doughnut-center">
+                                <span class="doughnut-percent">37,5%</span>
+                                <span class="doughnut-label">das mulheres</span>
+                            </div>
+                        </div>
+                        
+                        <div class="doughnut-legend">
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: linear-gradient(135deg, #9333EA, #C084FC);"></span>
+                                <span class="legend-text"><strong>1 em cada 3</strong> sofreu violência</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #F3E8FF;"></span>
+                                <span class="legend-text"><strong>2 em cada 3</strong> não sofreram</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-highlight">
+                        <div class="highlight-icon">⚡</div>
+                        <p class="highlight-text">A cada <strong>2 minutos</strong>, uma mulher é agredida no Brasil</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fonte dos dados -->
+            <div class="stats-source">
+                <p><strong>Fonte:</strong> Anuário Brasileiro de Segurança Pública 2025 (FBSP) e Pesquisa "Visível e Invisível: a Vitimização de Mulheres no Brasil" - 5ª Edição, 2025. Período: fevereiro/2024 a fevereiro/2025.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Destaques -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">O que você vai encontrar aqui</h2>
+            <div class="features-grid">
+                <a href="sobre.html" class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3 class="feature-title">Entenda o Problema</h3>
+                    <p class="feature-description">
+                        Conheça o Ciclo da Violência e entenda como a violência doméstica se desenvolve ao longo do tempo.
+                    </p>
+                    <span class="feature-link">Saiba mais →</span>
+                </a>
+                <a href="leis.html" class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3 class="feature-title">Direitos e Leis</h3>
+                    <p class="feature-description">
+                        Conheça a Lei Maria da Penha e os 5 tipos de violência reconhecidos pela legislação brasileira.
+                    </p>
+                    <span class="feature-link">Saiba mais →</span>
+                </a>
+                <a href="ajuda.html" class="feature-card feature-card-destaque">
+                    <div class="feature-icon">🆘</div>
+                    <h3 class="feature-title">Canais de Apoio</h3>
+                    <p class="feature-description">
+                        Acesse os canais de denúncia e apoio. Ligue 180, delegacias especializadas e muito mais.
+                    </p>
+                    <span class="feature-link">Peça ajuda →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Chamada para Ação -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Você não está sozinha</h2>
+                <p class="cta-text">
+                    A violência não é normal. Você tem direito a uma vida livre de medo e sofrimento. 
+                    Existem leis que te protegem e pessoas prontas para ajudar.
+                </p>
+                <a href="ajuda.html" class="btn btn-cta">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>Ligue 180 - Central de Atendimento</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">💜 Quebre o Silêncio</span>
+                    <p class="footer-description">
+                        Projeto educacional de conscientização sobre violência contra a mulher.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Entenda o Problema</a></li>
+                        <li><a href="leis.html">Direitos e Leis</a></li>
+                        <li><a href="ajuda.html">Canais de Apoio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-emergency">
+                    <h4>Emergência</h4>
+                    <div class="emergency-numbers">
+                        <div class="emergency-item">
+                            <span class="emergency-label">Ligue 180</span>
+                            <span class="emergency-desc">Central de Atendimento</span>
+                        </div>
+                        <div class="emergency-item">
+                            <span class="emergency-label">190</span>
+                            <span class="emergency-desc">Polícia Militar</span>
+                        </div>
+                        <div class="emergency-item">
+                            <span class="emergency-label">197</span>
+                            <span class="emergency-desc">Delegacia da Mulher</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Quebre o Silêncio - Projeto Educacional</p>
+                <p class="footer-message">💜 Juntas somos mais fortes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
